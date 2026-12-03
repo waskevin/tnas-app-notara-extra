@@ -1,0 +1,17 @@
+services:
+  app:
+    image: ghcr.io/dnzzl/notara:0.4.1
+    ports:
+      - "3000"
+    volumes:
+      - notara-data:/data
+    environment:
+      DATA_DIR: /data
+      PORT: "3000"
+      BETTER_AUTH_SECRET: ${BETTER_AUTH_SECRET:?set_a_unique_auth_secret_before_start}
+      BASE_URL: ${BASE_URL:-http://localhost:3000}
+      TRUSTED_ORIGINS: ${TRUSTED_ORIGINS:-http://localhost:3000}
+    restart: unless-stopped
+
+volumes:
+  notara-data:
