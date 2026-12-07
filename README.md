@@ -10,3 +10,5 @@ Offline-prepared dual-architecture materials for `linux/amd64` and `linux/arm64`
 - The first browser visit creates the initial account; no default password is included
 - Real NAS evidence: `publish/extra100-notara-runtime-20261203.json`
 - Submission status: offline_only_not_submitted
+- App IDs: `notara-extra-tnas`, `notara-extra-tnas-arm64`
+- Package version: `1.0.1`
